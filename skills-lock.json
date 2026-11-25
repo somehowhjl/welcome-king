@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "skills": {
+    "browser-cdp": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/browser-cdp/SKILL.md",
+      "computedHash": "6fa1c6365623e8d21927eaf1f9c710829ad685cb2bb92918a11f79bd813642f9"
+    },
+    "story": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story/SKILL.md",
+      "computedHash": "9a5f4686b022f9287de686a1550e7581167b955094693fa66771662c2d5b5b6c"
+    },
+    "story-cover": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story-cover/SKILL.md",
+      "computedHash": "9d845328c593a5fe512733a930e86cf56ce5d030c7b0359f0c3c1ffc86ced7f5"
+    },
+    "story-deslop": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story-deslop/SKILL.md",
+      "computedHash": "3b2644195ee73ba269563ea5cab4e83272d3c27697d5e0cd7c1f5599b0798376"
+    },
+    "story-import": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story-import/SKILL.md",
+      "computedHash": "c89e1811eab348bb2d4160ca6b10c2431f7a4e02dad10927f595f38511834a17"
+    },
+    "story-long-analyze": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story-long-analyze/SKILL.md",
+      "computedHash": "2988002efa2b49e8bbf8b0d31e0c4c800ef3dc3ff66d26bf7e7ce309284f60af"
+    },
+    "story-long-scan": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story-long-scan/SKILL.md",
+      "computedHash": "93848432154c041c70dc7d64349004c7a17f4da1e4770cefcb61c6a93d83616a"
+    },
+    "story-long-write": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story-long-write/SKILL.md",
+      "computedHash": "ed2b95e372eaa4d24dc3252ce3e2034f41acc5670d518f927d66826c845b8f8c"
+    },
+    "story-publish": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story-publish/SKILL.md",
+      "computedHash": "3588d47a1b279a750c6fe15d99367d07f7f6d60d5615cc8a842a466f1d8b8b68"
+    },
+    "story-review": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story-review/SKILL.md",
+      "computedHash": "7252ebd82fbe63c9db5384c799b81e470940e9b9fa1c94ea7d47066f82cadd45"
+    },
+    "story-setup": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story-setup/SKILL.md",
+      "computedHash": "09e17887ebd70c958a06c169366f4d7d50edd10b50f4545e7a3b3cb5038f6d81"
+    },
+    "story-short-analyze": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story-short-analyze/SKILL.md",
+      "computedHash": "3e21a6c75f8202e914862005d93b79e35a8511be8eed23f40f71dd8b2c815e2e"
+    },
+    "story-short-scan": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story-short-scan/SKILL.md",
+      "computedHash": "37c224bc2bb18bd857344bd87859ab475926c3399350bc62753546a526c37104"
+    },
+    "story-short-write": {
+      "source": "zenstory-ai/oh-story-claudecode",
+      "sourceType": "github",
+      "skillPath": "skills/story-short-write/SKILL.md",
+      "computedHash": "6f8190a458a20667888dacd42fd6c2921b3ee396c8312d3866c04840f8570098"
+    }
+  }
+}
